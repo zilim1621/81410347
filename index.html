@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>兒童遊戲學習樂園</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', 'Comic Sans MS', sans-serif;
+      background: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%);
+      min-height: 100vh;
+    }
+    header {
+      background: url('https://picsum.photos/seed/kids-banner/1200/300') center/cover;
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+      font-size: 2.5rem;
+    }
+    header h1 { font-size: 3rem; margin-bottom: 10px; }
+    nav {
+      background: #ff9a76;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+    nav a:hover { text-decoration: underline; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 30px 20px; }
+    .intro {
+      background: rgba(255,255,255,0.85);
+      border-radius: 20px;
+      padding: 30px;
+      margin-bottom: 40px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    .intro p { font-size: 1.2rem; line-height: 1.8; color: #555; }
+    .grid { display: flex; flex-wrap: wrap; gap: 25px; justify-content: center; }
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      width: 280px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .card:hover { transform: translateY(-8px); }
+    .card img { width: 100%; height: 180px; object-fit: cover; }
+    .card-body { padding: 20px; }
+    .card-body h3 { margin-bottom: 10px; color: #333; }
+    .card-body p { color: #666; font-size: 0.95rem; line-height: 1.6; }
+    .card-body a {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 8px 20px;
+      background: #ff9a76;
+      color: #fff;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .card-body a:hover { background: #e8855e; }
+    .reflection {
+      background: #ffe8d6;
+      border-radius: 20px;
+      padding: 30px;
+      margin-top: 40px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    .reflection h2 { color: #6b4f3c; margin-bottom: 15px; }
+    .reflection p { color: #555; font-size: 1.1rem; line-height: 1.8; }
+    .reflection a {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 25px;
+      background: #6b4f3c;
+      color: #fff;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .reflection a:hover { background: #543e2e; }
+    footer {
+      background: #333;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎮 兒童遊戲學習樂園</h1>
+    <p>在玩樂中學習，在學習中成長！</p>
+  </header>
+  <nav>
+    <a href="index.html">首頁</a>
+    <a href="2nd.html">數學小冒險</a>
+    <a href="3rd.html">英文單字王</a>
+    <a href="4th.html">邏輯迷宮</a>
+    <a href="5th.html">創意塗鴉</a>
+    <a href="6th.html">學習心得</a>
+  </nav>
+  <div class="container">
+    <div class="intro">
+      <h2>🌟 歡迎來到遊戲學習的世界！</h2>
+      <p>這裡有好多有趣的遊戲，讓你在玩樂中學習數學、英文、邏輯思考和創意表達。<br>
+      每個主題都精心設計，適合小朋友邊玩邊學，快來開始你的學習冒險吧！</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <img src="https://picsum.photos/seed/math-kids/400/250" alt="數學小冒險">
+        <div class="card-body">
+          <h3>🔢 數學小冒險</h3>
+          <p>透過有趣的數字遊戲和謎題，讓數學變得簡單又好玩！</p>
+          <a href="2nd.html">開始挑戰 →</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/seed/english-kids/400/250" alt="英文單字王">
+        <div class="card-body">
+          <h3>🔤 英文單字王</h3>
+          <p>搭配圖像和互動遊戲，輕鬆記住英文單字，打下語言基礎！</p>
+          <a href="3rd.html">開始挑戰 →</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/seed/logic-kids/400/250" alt="邏輯迷宮">
+        <div class="card-body">
+          <h3>🧩 邏輯迷宮</h3>
+          <p>走迷宮、解謎題，訓練你的觀察力和邏輯思考能力！</p>
+          <a href="4th.html">開始挑戰 →</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://picsum.photos/seed/art-kids/400/250" alt="創意塗鴉">
+        <div class="card-body">
+          <h3>🎨 創意塗鴉</h3>
+          <p>發揮想像力，用畫筆創造屬於你自己的藝術作品！</p>
+          <a href="5th.html">開始挑戰 →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="reflection">
+      <h2>📝 我的學習心得</h2>
+      <p>在兒童遊戲學習的過程中，我學到了好多有趣的知識！<br>
+      透過互動遊戲，學習變得更快樂、更有效率。快來看看我的心得分享吧！</p>
+      <a href="6th.html">閱讀心得 →</a>
+    </div>
+  </div>
+  <footer>
+    <p>&copy; 2026 兒童遊戲學習樂園 | 在玩樂中學習，在學習中成長</p>
+  </footer>
+</body>
+</html>
